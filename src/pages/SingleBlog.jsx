@@ -62,7 +62,7 @@ const SingleBlog = () => {
 
         <ReactMarkdown>
           {blog.content}
-        </ReactMarkdown>
+        </ReactMarkdown>    
       </article>
 
     </div>
