@@ -11,6 +11,42 @@ export const getBlogs = async () => {
     ]
   );
 };
+export const getBlogById = async (blogId) => {
+  return await databases.getDocument(
+    DATABASE_ID,
+    BLOG_COLLECTION_ID,
+    blogId
+  );
+};
+export const updateBlog = async (
+  blogId,
+  blogData
+) => {
+  return await databases.updateDocument(
+    DATABASE_ID,
+    BLOG_COLLECTION_ID,
+    blogId,
+    blogData
+  );
+};
+export const deleteBlog = async (blogId) => {
+  return await databases.deleteDocument(
+    DATABASE_ID,
+    BLOG_COLLECTION_ID,
+    blogId
+  );
+};
+export const getBlogBySlug = async (slug) => {
+  const response = await databases.listDocuments(
+    DATABASE_ID,
+    BLOG_COLLECTION_ID,
+    [
+      Query.equal("slug", slug)
+    ]
+  );
+
+  return response.documents[0];
+};
 
 const DATABASE_ID =
   import.meta.env.VITE_APPWRITE_DATABASE_ID;

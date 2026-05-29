@@ -15,3 +15,10 @@ export const uploadImage = async (file) => {
     throw error;
   }
 };
+export const getImageUrl = (fileId) => {
+  return `https://sgp.cloud.appwrite.io/v1/storage/buckets/${
+    import.meta.env.VITE_APPWRITE_BUCKET_ID
+  }/files/${fileId}/view?project=${
+    import.meta.env.VITE_APPWRITE_PROJECT_ID
+  }`;
+};
