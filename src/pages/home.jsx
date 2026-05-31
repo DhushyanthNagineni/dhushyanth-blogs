@@ -383,7 +383,7 @@ const Home = () => {
               <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
                 <div className="text-sm text-slate-500 mb-2">Email</div>
                 <div className="text-lg font-semibold text-slate-900">
-                  hello@yourdomain.com
+                  dhushyanth.nmd06@gmail.com
                 </div>
               </div>
 
@@ -427,7 +427,7 @@ const Home = () => {
 
             <div className="flex items-center gap-5">
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/in/dhushyanth-m-aa7638283/"
                 className="hover:text-green-700"
                 target="_blank"
                 rel="noreferrer"
@@ -435,7 +435,7 @@ const Home = () => {
                 LinkedIn
               </a>
               <a
-                href="https://www.instagram.com"
+                href="https://www.instagram.com/dhushyanth.06/"
                 className="hover:text-green-700"
                 target="_blank"
                 rel="noreferrer"
