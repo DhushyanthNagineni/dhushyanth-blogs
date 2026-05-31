@@ -2,27 +2,46 @@ import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-xl border-b border-white/10 bg-black/20">
-      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+    <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
 
         <Link
           to="/"
-          className="text-2xl font-bold tracking-tight"
+          className="text-2xl sm:text-3xl font-bold text-slate-900"
         >
-          <span className="text-green-400">Dev</span>Journey
+          BLOG
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8 text-sm text-zinc-300">
-          <Link to="/">Home</Link>
-          <Link to="/blogs">Blogs</Link>
-          <Link to="/dashboard">Dashboard</Link>
+        <nav className="flex items-center gap-3 sm:gap-6 text-slate-700 font-medium text-sm sm:text-base">
+
+          <Link
+            to="/"
+            className="hover:text-green-600 transition"
+          >
+            Home
+          </Link>
+
+          <Link
+            to="/blogs"
+            className="hover:text-green-600 transition"
+          >
+            Blogs
+          </Link>
+
+          <Link
+            to="/about"
+            className="hover:text-green-600 transition"
+          >
+            About
+          </Link>
+
         </nav>
 
-        <button className="bg-green-500 hover:bg-green-400 transition-all duration-300 px-5 py-2 rounded-xl text-sm font-medium text-black">
-          Login
-        </button>
+        
 
       </div>
+
     </header>
   );
 };
