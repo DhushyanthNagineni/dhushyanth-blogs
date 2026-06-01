@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /dashboard
+Disallow: /create-blog
+Disallow: /edit-blog
+Sitemap: https://blogs.dhushyanth.dev/sitemap.xml
